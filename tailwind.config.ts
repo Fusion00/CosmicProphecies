@@ -18,7 +18,7 @@ export default {
         },
       },
       screens: {
-        'xl-custom': '1120px', // Custom breakpoint for 1120px
+        'mob': '822px', 
         'mob-sm': '320px',
         'mob-md': '375px',
         'mob-lg': '425px'

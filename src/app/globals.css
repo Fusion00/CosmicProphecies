@@ -9,4 +9,29 @@
     font-family: 'Felix Titling';
     src: url('/fonts/Felixti.ttf') format('truetype'); /* Update the path if necessary */
   }
+
+@keyframes marquee {
+  0% {
+    transform: translateX(0);
+  }
+  100% {
+    transform: translateX(-50%);
+  }
+}
+
+.cp-marquee {
+  overflow: hidden;
+  width: 100%;
+}
+
+.cp-marquee__inner {
+  display: flex;
+  width: max-content;
+  --marquee-speed: 22s;
+  animation: marquee var(--marquee-speed) linear infinite;
+}
+
+.cp-marquee:hover .cp-marquee__inner {
+  --marquee-speed: 40s;
+}
   

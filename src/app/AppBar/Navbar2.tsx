@@ -1,4 +1,7 @@
+"use client";
+
 import React, { useState } from 'react';
+import Link from 'next/link';
 
 const Navbar2 = () => {
     type MenuItem = {
@@ -23,7 +26,7 @@ const Navbar2 = () => {
     ];
 
     return (
-        <div>
+        <div className="relative z-30">
             <div className="bg-black py-4 mob-lg:py-8 px-4 mob-lg:px-12 bg-[url('/spacefooter.jpg')] gap-x-5 items-center grid grid-cols-7">
                 <div className="col-span-7 border-0 border-white flex justify-end">
                     {/* Menu Button - 1 */}
@@ -39,14 +42,14 @@ const Navbar2 = () => {
                 </div>
                 <div className="flex justify-center col-span-7 items-center gap-2">
                     <div className="bg-white h-[1px] w-full" />
-                    <div>
-                        <img src="logo.png" className="h-10 mob-lg:h-14 w-24 mob-lg:w-28" />
-                    </div>
+                    <Link href="/" className="flex justify-center">
+                        <img src="logo.png" className="h-10 mob-lg:h-14 w-24 mob-lg:w-28 hover:opacity-90 cursor-pointer" alt="Cosmic Prophecies" />
+                    </Link>
                     <div className="bg-white h-[1px] w-full" />
                 </div>
             </div>
             <div
-                className="absolute h-4 lg:h-8 w-full bg-black -mt-1 bg-[url('/spacefooter.jpg')]"
+                className="absolute z-20 h-4 lg:h-8 w-full bg-black -mt-1 bg-[url('/spacefooter.jpg')]"
                 style={{
                 clipPath:
                     'polygon(2% 47%, 5% 75%, 16% 118%, 29% 63%, 32% 45%, 38% 33%, 54% 50%, 57% 51%, 70% 26%, 88% 21%, 99% 60%, 120% 5%, 0% 5%)',
